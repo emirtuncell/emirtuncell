@@ -3,7 +3,7 @@
 <h1 align="center">👋 Merhaba, ben Emir Tuncel</h1>
 
 <p align="center">
-🎓 Namık Kemal Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim.<br>
+🎓 Namık Kemal Üniversitesi Bilgisayar Mühendisliği bölümünden mezun oldum.<br>
 💻 <strong>Yapay zeka ve Backend</strong> konusunda ilgiliyim, şu anda <strong>Python</strong>,<strong>Java</strong>, <strong>Vue.js</strong> ve <strong>SQLite</strong> teknolojileriyle çalışıyorum.<br>
 ⚙️ <strong>IoT</strong>, <strong>Veri Bilimi</strong> ve <strong>Full-Stack geliştirme</strong> alanlarına ilgi duyuyorum.
 
